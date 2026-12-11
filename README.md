@@ -1,9 +1,4 @@
-<img src="./banner.svg" alt="Artem Voloschenko, Junior Backend Developer" width="100%">
-
-Junior backend developer from Kyiv, second-year Software Engineering student at Kyiv-Mohyla Academy (NaUKMA).
-I write backends in TypeScript and Java and like taking a project all the way to tests and deployment.
-
-<img src="./stack.svg" alt="Stack: TypeScript, Node.js, Hono, Fastify, Express, Java, PostgreSQL, Prisma, SQLite, React, Docker, Git" width="100%">
+<img src="./banner.svg" alt="Artem Voloschenko, Junior Backend Developer. Stack: TypeScript, Node.js, Hono, Fastify, Express, Java, PostgreSQL, Prisma, SQLite, React, Docker, Git" width="100%">
 
 ### Projects
 
